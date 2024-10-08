@@ -1,7 +1,13 @@
 = <u>Découverte de l’environnement économique et écologique</u> =
 
 
-[[File:/image/image1.png]]
+[[https://github.com/jeremywtp/watripont_barberis/blob/main/images/image1.png]]
+
+</center><div style="text-align: center;">
+    <img src="https://github.com/jeremywtp/watripont_barberis/blob/main/images/image1.png" alt="Image">
+</div>
+
+
 
 
 
