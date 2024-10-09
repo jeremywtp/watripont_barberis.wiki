@@ -32,7 +32,6 @@ Le stockage de données sur ADN s’inspire des mécanismes biologiques et utili
 === Caractéristiques techniques ===
 L'ADN est une molécule incroyablement stable et peut rester intacte pendant des milliers d’années dans les bonnes conditions. 
 
-=== Caractéristiques techniques ===
 * Capacité de stockage :
   * 1 gramme d'ADN peut stocker jusqu'à 215 pétaoctets de données.
   * L'équivalent d'un data center pourrait tenir dans quelques grammes d'ADN.
@@ -41,5 +40,3 @@ L'ADN est une molécule incroyablement stable et peut rester intacte pendant des
   * Exemples : génome d'un cheval décrypté à partir d'un os vieux de 700 000 ans.
 * Durée de vie :
   * Supérieure à celle des disques durs actuels (5 à 10 ans).
-
-[[File:DNA_storage.jpg|thumb|right|300px|Figure 1 : Représentation du stockage ADN en laboratoire.]]
