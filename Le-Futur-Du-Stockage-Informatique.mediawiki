@@ -33,7 +33,7 @@ De plus, un seul disque de verre peut contenir jusqu'à 360 téraoctets de donn�
 
 Une autre solution se distingue par son potentiel révolutionnaire, le stockage de données sur ADN. En s'inspirant des mécanismes de la biologie, cette technologie utilise la capacité naturelle de l'ADN à stocker des informations génétiques pour en faire un support de données numérique. L'idée d'utiliser l'ADN pour stocker des données numériques a été proposée dans les années 1990 mais les premières expériences n'ont pas permis de stocker de grandes quantités d'informations en raison des limitations des technologies de synthèse et de séquençage disponibles à l'époque.
 
-[[https://github.com/jeremywtp/watripont_barberis/blob/main/images/image6.png|center]]
+[[https://github.com/jeremywtp/watripont_barberis/blob/main/images/image6.PNG|center]]
 
 === Caractéristiques techniques ===
 L'ADN, en tant que molécule porteuse de l’information génétique est incroyablement stable et peut rester intacte pendant des milliers voire des millions d’années dans les bonnes conditions. La preuve en est, en 2013 au Canada des chercheurs sont parvenus à décrypter le génome entier d'un cheval grâce à son os vieux de 700.000 ans25. Cela signifie que, sous des conditions de stockage adéquates, les données stockées dans l'ADN pourraient être préservées sur des échelles de temps encore plus longues. Pour rappel, la durée de vie actuelle des disques durs varie entre 5 et 10 ans, même si elle peut être prolongée avec une utilisation classique. 
