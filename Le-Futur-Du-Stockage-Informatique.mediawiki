@@ -40,6 +40,8 @@ L'ADN, en tant que molécule porteuse de l’information génétique est incroya
 
 Chaque base de l'ADN (A, T, C, G) représente deux bits d'information, ce qui permet une densité de stockage sans précédent et de réduire l'espace de stockage à des niveaux microscopiques. La capacité de stockage d'un data center entier de la taille d'un terrain de football pourrait tenir dans quelques grammes d'ADN​ seulement, sachant qu’un seul gramme d'ADN peut stocker jusqu'à 215 pétaoctets de données, soit environ 215 000 000 gigaoctet
 
+[[https://github.com/jeremywtp/watripont_barberis/blob/main/images/image7.png|center]]
+
 == Processus de codage et de lecture ==
 
 Le processus de stockage de données sur ADN commence par la synthèse de l'ADN. Les données sont d'abord converties en une séquence binaire qui est ensuite traduite en une séquence d'ADN à l'aide d'un algorithme qui associe chaque paire binaire à une base ADN. 
@@ -49,8 +51,6 @@ Sachant qu’il n’y a pas de norme universelle pour l'encodage ADN/binaire, 10
 
 Une fois les données encodées, la synthèse d'ADN est réalisée par des machines capables de produire la séquence d'ADN artificielle correspondant à ces données. Ces brins d'ADN peuvent ensuite être stockés dans de petites capsules, prêtes à être lues des années plus tard. 
 Pour la récupération des données, l'ADN est séquencé pour lire les informations qu'il contient. Le séquençage de l'ADN, auparavant extrêmement coûteux, est désormais possible à partir de 2000 dollars. 
-
-[[https://github.com/jeremywtp/watripont_barberis/blob/main/images/image7.png|center]]
 
 Bien que prometteur, le stockage ADN présente encore des défis technologiques. L'un des principaux obstacles réside dans le coût élevé de la synthèse d'ADN supérieur aux autres formes de stockage actuelles29. La vitesse d'écriture est encore très lente, ce qui limite l'usage de l'ADN aux applications d'archivage pour du stockage de données à long terme dit froid. À ce jour, le record de l’Université de Washington, Microsoft et Twist Bioscience ont permis de stocker 1 gigaoctet de données dans l'ADN et de récupérer ces informations avec une précision de 100 % sans erreurs.  
 
