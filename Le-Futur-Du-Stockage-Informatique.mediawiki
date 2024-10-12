@@ -9,6 +9,27 @@
 == Problématique ==
 Les technologies actuelles de stockage commencent à montrer leurs limites face à cette croissance exponentielle des données générées chaque jour. D'ici 2025, les prévisions annoncent qu’il est prévu que le volume total de données atteigne 175 zettabytes, se qui mettrait sous pression les infrastructures de stockage informatique actuelles. 
 
+== L'impact des données dans le monde actuel ==
+
+Si le stockage informatique représente un enjeu pour notre futur c'est parce que celui-ci à un fort impact sur notre environnement notamment. La plupart de nos données sont stockées dans des infrastructures nommées datacenter.
+
+==Les datacenters et leur impact aujourd'hui.==
+===Définition datacenter===
+Un datacenter est un bâtiment regroupant des serveurs informatique dont le but est de contenir une grande qauntité données.
+Il existe plusieurs types de datacenters.
+
+Datacenters internes ou traditionnels qui regroupent :
+
+*'''''Public local''''' : Datacenters internes dédiés à l’hébergement du système d’information des organisations publiques des territoires (Conseils Régionaux, Conseils Départementaux, SDIS, COMUE, Communautés d’Agglomération, Communautés Urbaines, Métropoles, mairies de plus de 30 000 habitants, CHRU, CHU et centres hospitaliers).
+*'''''Public national''''' : Datacenters internes dédiés à l’hébergement du système d’information de l’Etat, des Ministères, des Administrations centrales (ODAC) et des entreprises publiques (EPIC).
+*'''''Entreprises''''' : Datacenters internes dédiés à l’hébergement du système d’information des entreprises (se situent la plupart du temps dans les locaux de l'entreprise).
+*'''''HPC ou High Performance Computing''''' : datacenters aussi appelés supercalculateurs dédiés aux opérations de calcul intensif
+
+Datacenters “Cloud” qui regroupent : 
+
+*'''''Colocations''''' : datacenters opérés par un tier, pouvant héberger le système d’information de plusieurs entités clientes qui ont chacune leurs propre parc informatique, les clients pouvant être des entreprises (dont des entreprises du digital) ou des organisations publiques
+*'''''Les Hyperscalers''''' : datacenters opérés par et pour un fournisseur de services cloud. Ces datacenters ont généralement une capacité d’hébergement IT plus importante car conçus pour l’hypercroissance. Les optimisations et innovations en termes d’urbanisation des salles, de refroidissement et de taux d’utilisation des ressources IT sont aussi supposées plus importantes que dans un datacenter de collocation, notamment car les fournisseurs de services cloud ayant une envergure suffisante pour gérer leurs propres datacenters ont un budget R&D important et des cas d’application concrets facilement accessibles.
+ 
 == Technologies prometteuses ==
 Pour résoudre ce problème et répondre aux besoins, de nouvelles technologies de stockage informatique voient le jour et dont certaines pourraient révolutionner complétement le domaine.
 {| class="wikitable" style="text-align:center; width:80%; margin:auto"
