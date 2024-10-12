@@ -1,6 +1,7 @@
-[[https://github.com/jeremywtp/watripont_barberis/blob/main/images/21919940.png|width=300px]] <br>
-IUT Aix-Marseille – Site d’Aix-en-Provence<br>
-Département Informatique <br>
+[[https://github.com/jeremywtp/watripont_barberis/blob/main/images/21919940.png|width=300px]]
+
+IUT Aix-Marseille – Site d’Aix-en-Provence
+Département Informatique 
 413 avenue Gaston Berger<br>
 13625 Aix-en-Provence cedex 01<br>
 Téléphone 04 42 93 90 43<br>
