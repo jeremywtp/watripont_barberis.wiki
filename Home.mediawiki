@@ -1,5 +1,15 @@
 == Sommaire ==
 
+#[[L'enjeu-du-stockage-des-données|L'enjeu du stockage des données]]
+##[[L'enjeu-du-stockage-des-données#table-of-contents|Table of Contents]]
+##[[L'enjeu-du-stockage-des-données#user-content-Limpact_des_donnes_dans_le_monde_actuel|L'impact des données dans le monde actuel]]
+###[[L'enjeu-du-stockage-des-données#user-content-Les_datacenters_et_leur_impact_aujourdhui|Les datacenters et leur impact aujourd'hui]]
+####[[L'enjeu-du-stockage-des-données#user-content-Dfinition_datacenter|Définition datacenter]]
+###[[L'enjeu-du-stockage-des-données#user-content-Impact_sur_lenvironnement|Impact sur l’environnement]]
+####[[L'enjeu-du-stockage-des-données#user-content-Limpact_nergtique|L’impact énergétique]]
+####[[L'enjeu-du-stockage-des-données#user-content-Une_empreinte_carbone_leve|Une empreinte carbone élevée]]
+####[[L'enjeu-du-stockage-des-données#user-content-Les_datacenters_une_menace_pour_nos_ressources_abiotiques_|Les datacenters, une menace pour nos ressources abiotiques ?]]
+####[[L'enjeu-du-stockage-des-données#user-content-Illustration_du_phnomne_par_une_ressource_primordiale__le_cuivre|Illustration du phénomène par une ressource primordiale : le cuivre]]
 # [[Le-Futur-Du-Stockage-Informatique|Le Futur Du Stockage Informatique]]
 ## [[Le-Futur-Du-Stockage-Informatique#Découverte de l’environnement économique et écologique#Table of Contents|Table of Contents]]
 ##[[Le-Futur-Du-Stockage-Informatique#user-content-Le_Futur_Du_Stockage_Informatique|Le Futur Du Stockage Informatique]]
