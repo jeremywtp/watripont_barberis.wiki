@@ -7,9 +7,8 @@
 :::::::::::[[https://github.com/jeremywtp/watripont_barberis/blob/main/images/image2.png|width=500px]]
 
 == Problématique ==
-Les technologies actuelles de stockage commencent à montrer leurs limites face à cette croissance exponentielle des données générées chaque jour. D'ici 2025, les prévisions annoncent qu’il est prévu que le volume total de données atteigne 175 zettabytes, se qui mettrait sous pression les infrastructures de stockage informatique actuelles.<ref>[https://github.com/utilisateur/projet/fichier.txt Voir le fichier sur GitHub]</ref>
+Les technologies actuelles de stockage commencent à montrer leurs limites face à cette croissance exponentielle des données générées chaque jour. D'ici 2025, les prévisions annoncent qu’il est prévu que le volume total de données atteigne 175 zettabytes, se qui mettrait sous pression les infrastructures de stockage informatique actuelles.
 
-<references />
 == Technologies prometteuses ==
 Pour résoudre ce problème et répondre aux besoins, de nouvelles technologies de stockage informatique voient le jour et dont certaines pourraient révolutionner complétement le domaine.
 {| class="wikitable" style="text-align:center; width:80%; margin:auto"
@@ -25,8 +24,9 @@ Pour résoudre ce problème et répondre aux besoins, de nouvelles technologies 
 |}
 
 == Le cristal de mémoire 5D ==
-Parmi toutes ces technologies, le cristal de mémoire 5D quant à lui est une technologie en plein développement qui utilise des cristaux de quartz pour stocker des données de manière extrêmement dense. Inscrit au Guinness World Records en 201423 (), il offre contrairement aux supports actuels une durée de vie quasi éternelle. Les cristaux sont résistants aux rayons UV, aux températures extrêmes, ils résistent à des impacts de 10 tonnes par cm² et une exposition prolongée aux radiations cosmiques. 
+Parmi toutes ces technologies, le cristal de mémoire 5D quant à lui est une technologie en plein développement qui utilise des cristaux de quartz pour stocker des données de manière extrêmement dense. Inscrit au Guinness World Records en 2014<ref>[https://www.guinnessworldrecords.com/world-records/412399-most-durable-digital-storage-medium  Voir le fichier sur GitHub]</ref> (), il offre contrairement aux supports actuels une durée de vie quasi éternelle. Les cristaux sont résistants aux rayons UV, aux températures extrêmes, ils résistent à des impacts de 10 tonnes par cm² et une exposition prolongée aux radiations cosmiques. 
 De plus, un seul disque de verre peut contenir jusqu'à 360 téraoctets de données soit 360 gigaoctet. Cependant, malgré son potentiel, nous sommes loin d’une adoption et d’une utilisation à grande échelle. Son utilisation et pour le moment uniquement dans des cas spécifiques. Récemment une équipe de chercheurs de l’Optoelectronics Research Centre (ORC) de l’Université de Southampton ont réussi à inscrire l’intégralité du génome humain dans ce cristal de mémoire 5D. Les chercheurs pourraient en effet avoir la capacité de restaurer notre espèce dans des milliers ou millions d’années, mais aussi celui d’espèces en voie de disparition comme les plantes et les animaux.   
+<references />
 
 :::::::::::[[https://github.com/jeremywtp/watripont_barberis/blob/main/images/image3.png|width=500px]]
 
