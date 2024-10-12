@@ -1,10 +1,10 @@
 = <u>Découverte de l’environnement économique et écologique</u> =
 
-:::::::::::[[https://github.com/jeremywtp/watripont_barberis/blob/main/images/image1.png|50px|ldgld]]
+:::::::::::[[https://github.com/jeremywtp/watripont_barberis/blob/main/images/image1.png|height=500px]]
 
 = Le Futur Du Stockage Informatique  =
 
-:::::::::::[[https://github.com/jeremywtp/watripont_barberis/blob/main/images/image2.png|center]]
+:::::::::::[[https://github.com/jeremywtp/watripont_barberis/blob/main/images/image2.png|height=500px]]
 
 == Problématique ==
 Les technologies actuelles de stockage commencent à montrer leurs limites face à cette croissance exponentielle des données générées chaque jour. D'ici 2025, les prévisions annoncent qu’il est prévu que le volume total de données atteigne 175 zettabytes, se qui mettrait sous pression les infrastructures de stockage informatique actuelles.
@@ -27,27 +27,27 @@ Pour résoudre ce problème et répondre aux besoins, de nouvelles technologies 
 Parmi toutes ces technologies, le cristal de mémoire 5D quant à lui est une technologie en plein développement qui utilise des cristaux de quartz pour stocker des données de manière extrêmement dense. Inscrit au Guinness World Records en 201423 (), il offre contrairement aux supports actuels une durée de vie quasi éternelle. Les cristaux sont résistants aux rayons UV, aux températures extrêmes, ils résistent à des impacts de 10 tonnes par cm² et une exposition prolongée aux radiations cosmiques. 
 De plus, un seul disque de verre peut contenir jusqu'à 360 téraoctets de données soit 360 gigaoctet. Cependant, malgré son potentiel, nous sommes loin d’une adoption et d’une utilisation à grande échelle. Son utilisation et pour le moment uniquement dans des cas spécifiques. Récemment une équipe de chercheurs de l’Optoelectronics Research Centre (ORC) de l’Université de Southampton ont réussi à inscrire l’intégralité du génome humain dans ce cristal de mémoire 5D. Les chercheurs pourraient en effet avoir la capacité de restaurer notre espèce dans des milliers ou millions d’années, mais aussi celui d’espèces en voie de disparition comme les plantes et les animaux.   
 
-:::::::::::[[https://github.com/jeremywtp/watripont_barberis/blob/main/images/image3.png|center]]
+:::::::::::[[https://github.com/jeremywtp/watripont_barberis/blob/main/images/image3.png|height=500px]]
 
 == Le stockage ADN, une solution révolutionnaire ==
 
 Une autre solution se distingue par son potentiel révolutionnaire, le stockage de données sur ADN. En s'inspirant des mécanismes de la biologie, cette technologie utilise la capacité naturelle de l'ADN à stocker des informations génétiques pour en faire un support de données numérique. L'idée d'utiliser l'ADN pour stocker des données numériques a été proposée dans les années 1990 mais les premières expériences n'ont pas permis de stocker de grandes quantités d'informations en raison des limitations des technologies de synthèse et de séquençage disponibles à l'époque.
 
-[[https://github.com/jeremywtp/watripont_barberis/blob/main/images/image6.PNG|center]]
+:::::::::::[[https://github.com/jeremywtp/watripont_barberis/blob/main/images/image6.PNG|height=500px]]
 
 === Caractéristiques techniques ===
 L'ADN, en tant que molécule porteuse de l’information génétique est incroyablement stable et peut rester intacte pendant des milliers voire des millions d’années dans les bonnes conditions. La preuve en est, en 2013 au Canada des chercheurs sont parvenus à décrypter le génome entier d'un cheval grâce à son os vieux de 700.000 ans25. Cela signifie que, sous des conditions de stockage adéquates, les données stockées dans l'ADN pourraient être préservées sur des échelles de temps encore plus longues. Pour rappel, la durée de vie actuelle des disques durs varie entre 5 et 10 ans, même si elle peut être prolongée avec une utilisation classique. 
 
 Chaque base de l'ADN (A, T, C, G) représente deux bits d'information, ce qui permet une densité de stockage sans précédent et de réduire l'espace de stockage à des niveaux microscopiques. La capacité de stockage d'un data center entier de la taille d'un terrain de football pourrait tenir dans quelques grammes d'ADN​ seulement, sachant qu’un seul gramme d'ADN peut stocker jusqu'à 215 pétaoctets de données, soit environ 215 000 000 gigaoctet
 
-:::::::::::[[https://github.com/jeremywtp/watripont_barberis/blob/main/images/image7.png|center]]
+:::::::::::[[https://github.com/jeremywtp/watripont_barberis/blob/main/images/image7.png|height=500px]]
 
 == Processus de codage et de lecture ==
 
 Le processus de stockage de données sur ADN commence par la synthèse de l'ADN. Les données sont d'abord converties en une séquence binaire qui est ensuite traduite en une séquence d'ADN à l'aide d'un algorithme qui associe chaque paire binaire à une base ADN. 
 Sachant qu’il n’y a pas de norme universelle pour l'encodage ADN/binaire, 10 pourrait correspondre à l'adénine (A), 01 à la thymine (T), et ainsi de suite.
 
-:::::::::::[[https://github.com/jeremywtp/watripont_barberis/blob/main/images/image4.png|center]]
+:::::::::::[[https://github.com/jeremywtp/watripont_barberis/blob/main/images/image4.png|height=500px]]
 
 Une fois les données encodées, la synthèse d'ADN est réalisée par des machines capables de produire la séquence d'ADN artificielle correspondant à ces données. Ces brins d'ADN peuvent ensuite être stockés dans de petites capsules, prêtes à être lues des années plus tard. 
 Pour la récupération des données, l'ADN est séquencé pour lire les informations qu'il contient. Le séquençage de l'ADN, auparavant extrêmement coûteux, est désormais possible à partir de 2000 dollars. 
