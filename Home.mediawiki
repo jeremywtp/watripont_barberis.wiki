@@ -1,1 +1,5 @@
-= Le Futur Du Stockage Informatique  =
+== Sommaire ==
+
+# [[Le Futur Du Stockage Informatique#Découverte de l’environnement économique et écologique|Le Futur Du Stockage Informatique]]
+# [[NomDeLaPage2#NomDeLaSection2|Titre de la section 2 dans la page 2]]
+# [[NomDeLaPage3#NomDeLaSection3|Titre de la section 3 dans la page 3]]
