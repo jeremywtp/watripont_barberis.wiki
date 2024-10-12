@@ -20,7 +20,8 @@ Datacenters “Cloud” qui regroupent :
 
 Les datacenters peuvent être de différentes échelles selon les activités des entreprises, les datacenters les plus grands en surface peuvent stocker beaucoup de données allant de plusieurs pétaoctets (10 puissance 15 octets) à plusieurs exaoctets (10 puissance 18 octets)<ref>https://etudestech.com/decryptage/data-center</ref>.
 
-::::::::::::::::::::::[[https://github.com/jeremywtp/watripont_barberis/blob/main/images/datacenter_equinix.png|]]'''''Photo d’un des plus gros datacenters de France Equinix PA3 - Paris, Saint-Denis : 21050 mètres carrés soit environ 3,5 terrains de football'''''
+
+:::::::::::[[https://github.com/jeremywtp/watripont_barberis/blob/main/images/datacenter_equinix.png|width=500px]]'''''Photo d’un des plus gros datacenters de France Equinix PA3 - Paris, Saint-Denis : 21050 mètres carrés soit environ 3,5 terrains de football'''''
 
 
 ==Impact sur l’environnement==
