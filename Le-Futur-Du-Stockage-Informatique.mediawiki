@@ -7,46 +7,7 @@
 [[https://github.com/jeremywtp/watripont_barberis/blob/main/images/image2.png|center]]
 
 == Problématique ==
-Les technologies actuelles de stockage commencent à montrer leurs limites face à cette croissance exponentielle des données générées chaque jour. D'ici 2025, les prévisions annoncent qu’il est prévu que le volume total de données atteigne 175 zettabytes, se qui mettrait sous pression les infrastructures de stockage informatique actuelles. 
-
-== L'impact des données dans le monde actuel ==
-
-Si le stockage informatique représente un enjeu pour notre futur c'est parce que celui-ci à un fort impact sur notre environnement notamment. La plupart de nos données sont stockées dans des infrastructures nommées datacenter.
-
-==Les datacenters et leur impact aujourd'hui.==
-===Définition datacenter===
-Le datacenter ou centre de données est un lieu qui va regrouper des serveurs dans des baies (unités où les serveurs sont empilés). Des données vont être traitées, stockées et organisées dans ces serveurs. Le but du datacenter est de contenir une grande quantité données et il existe plusieurs types de datacenters.
-
-Datacenters internes ou traditionnels qui regroupent :
-
-*'''''Public local''''' : Datacenters internes dédiés à l’hébergement du système d’information des organisations publiques des territoires (Conseils Régionaux, Conseils Départementaux, SDIS, COMUE, Communautés d’Agglomération, Communautés Urbaines, Métropoles, mairies de plus de 30 000 habitants, CHRU, CHU et centres hospitaliers).
-*'''''Public national''''' : Datacenters internes dédiés à l’hébergement du système d’information de l’Etat, des Ministères, des Administrations centrales (ODAC) et des entreprises publiques (EPIC).
-*'''''Entreprises''''' : Datacenters internes dédiés à l’hébergement du système d’information des entreprises (se situent la plupart du temps dans les locaux de l'entreprise).
-*'''''HPC ou High Performance Computing''''' : datacenters aussi appelés supercalculateurs dédiés aux opérations de calcul intensif
-
-Datacenters “Cloud” qui regroupent : 
-
-*'''''Colocations''''' : datacenters opérés par un tier, pouvant héberger le système d’information de plusieurs entités clientes qui ont chacune leurs propre parc informatique, les clients pouvant être des entreprises (dont des entreprises du digital) ou des organisations publiques
-*'''''Les Hyperscalers''''' : datacenters opérés par et pour un fournisseur de services cloud. Ces datacenters ont généralement une capacité d’hébergement IT plus importante car conçus pour l’hypercroissance.
-
-Les datacenters peuvent être de différentes échelles selon les activités des entreprises, les datacenters les plus grands en surface peuvent stocker beaucoup de données allant de plusieurs pétaoctets (10 puissance 15 octets) à plusieurs exaoctets (10 puissance 18 octets).
-
-==Impact sur l’environnement==
-===L’impact énergétique===
-Ces infrastructures énormes ont un fort impact sur l’environnement car pour fonctionner
-correctement les serveurs doivent être alimentés en électricité de manière constante. Comme
-les serveurs sont superposés dans des baies cela implique un nombre conséquent de serveurs
-regroupés sur une surface relativement restreinte et cela a pour effet de dégager énormément
-de chaleur et cette chaleur est dangereuse pour l’intégrité des serveurs et ceux-ci peuvent se
-retrouver ralentis en cas de température élevée. Cela implique l’utilisation importante de
-systèmes de refroidissement pour que les serveurs fonctionnent de manière optimale. Les
-systèmes de refroidissement ont besoin d’électricité pour être alimentés et cela combiné avec
-leur fonctionnement constant fait que les datacenters sont les bâtiments les plus énergivores
-et consomment environ 50 fois plus d’électricité en termes de surface qu’un bureau classique
-d’entreprise. En 2024 on estime que 3% de l’utilisation de l’électricité dans le monde est
-dédiée aux datacenters ce qui est assez conséquent sachant qu’en 2023 elle était estimée à
-1.5% de la consommation électrique mondiale.
-
+Les technologies actuelles de stockage commencent à montrer leurs limites face à cette croissance exponentielle des données générées chaque jour. D'ici 2025, les prévisions annoncent qu’il est prévu que le volume total de données atteigne 175 zettabytes, se qui mettrait sous pression les infrastructures de stockage informatique actuelles.
 
 == Technologies prometteuses ==
 Pour résoudre ce problème et répondre aux besoins, de nouvelles technologies de stockage informatique voient le jour et dont certaines pourraient révolutionner complétement le domaine.
