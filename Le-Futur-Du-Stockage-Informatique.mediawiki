@@ -1,6 +1,6 @@
 = <u>Découverte de l’environnement économique et écologique</u> =
 
-[[https://github.com/jeremywtp/watripont_barberis/blob/main/images/image1.png|center]]
+[[https://github.com/jeremywtp/watripont_barberis/blob/main/images/image1.png|300px]]
 
 = Le Futur Du Stockage Informatique  =
 
