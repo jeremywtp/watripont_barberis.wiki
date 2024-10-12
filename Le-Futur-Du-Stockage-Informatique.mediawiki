@@ -7,8 +7,9 @@
 :::::::::::[[https://github.com/jeremywtp/watripont_barberis/blob/main/images/image2.png|width=500px]]
 
 == Problématique ==
-Les technologies actuelles de stockage commencent à montrer leurs limites face à cette croissance exponentielle des données générées chaque jour. D'ici 2025, les prévisions annoncent qu’il est prévu que le volume total de données atteigne 175 zettabytes, se qui mettrait sous pression les infrastructures de stockage informatique actuelles.
+Les technologies actuelles de stockage commencent à montrer leurs limites face à cette croissance exponentielle des données générées chaque jour. D'ici 2025, les prévisions annoncent qu’il est prévu que le volume total de données atteigne 175 zettabytes, se qui mettrait sous pression les infrastructures de stockage informatique actuelles.<ref>[https://github.com/utilisateur/projet/fichier.txt Voir le fichier sur GitHub]</ref>
 
+<references />
 == Technologies prometteuses ==
 Pour résoudre ce problème et répondre aux besoins, de nouvelles technologies de stockage informatique voient le jour et dont certaines pourraient révolutionner complétement le domaine.
 {| class="wikitable" style="text-align:center; width:80%; margin:auto"
