@@ -1,5 +1,12 @@
 == Sommaire ==
 
-# [[Le Futur Du Stockage Informatique#Découverte de l’environnement économique et écologique|Le Futur Du Stockage Informatique]]
-# [[NomDeLaPage2#NomDeLaSection2|Titre de la section 2 dans la page 2]]
-# [[NomDeLaPage3#NomDeLaSection3|Titre de la section 3 dans la page 3]]
+# [[Le-Futur-Du-Stockage-Informatique|Le Futur Du Stockage Informatique]]
+## [[Le-Futur-Du-Stockage-Informatique#Découverte de l’environnement économique et écologique#Table of Contents|Table of Contents]]
+##[[Le-Futur-Du-Stockage-Informatique#user-content-Le_Futur_Du_Stockage_Informatique|Le Futur Du Stockage Informatique]]
+###[[Le-Futur-Du-Stockage-Informatique#user-content-Problmatique|Problématique]]
+###[[Le-Futur-Du-Stockage-Informatique#user-content-Technologies_prometteuses|Technologies prometteuses]]
+####[[Le-Futur-Du-Stockage-Informatique#user-content-Le_cristal_de_mmoire_5D|Le cristal de mémoire 5D]]
+###[[Le-Futur-Du-Stockage-Informatique#user-content-Le_stockage_ADN_une_solution_rvolutionnaire|Le stockage ADN, une solution révolutionnaire]]
+####[[Le-Futur-Du-Stockage-Informatique#user-content-Caractristiques_techniques|Caractéristiques techniques]]
+####[[Le-Futur-Du-Stockage-Informatique#user-content-Processus_de_codage_et_de_lecture|Processus de codage et de lecture]]
+###[[Le-Futur-Du-Stockage-Informatique#user-content-Dfis_et_perspectives|Défis et perspectives]]
