@@ -23,7 +23,7 @@ Pour résoudre ce problème et répondre aux besoins, de nouvelles technologies 
 | Mémoire résistive (ReRAM) || Utilise la variation de résistance électrique pour stocker des informations.
 |}
 
-== Le cristal de mémoire 5D ==
+=== Le cristal de mémoire 5D ===
 Parmi toutes ces technologies, le cristal de mémoire 5D quant à lui est une technologie en plein développement qui utilise des cristaux de quartz pour stocker des données de manière extrêmement dense. Inscrit au Guinness World Records en 2014<ref>[https://www.guinnessworldrecords.com/world-records/412399-most-durable-digital-storage-medium https://www.guinnessworldrecords.com/world-records/412399-most-durable-digital-storage-medium]</ref> (), il offre contrairement aux supports actuels une durée de vie quasi éternelle. Les cristaux sont résistants aux rayons UV, aux températures extrêmes, ils résistent à des impacts de 10 tonnes par cm² et une exposition prolongée aux radiations cosmiques. 
 De plus, un seul disque de verre peut contenir jusqu'à 360 téraoctets de données soit 360 gigaoctet. Cependant, malgré son potentiel, nous sommes loin d’une adoption et d’une utilisation à grande échelle. Son utilisation et pour le moment uniquement dans des cas spécifiques. Récemment une équipe de chercheurs de l’Optoelectronics Research Centre (ORC) de l’Université de Southampton ont réussi à inscrire l’intégralité du génome humain dans ce cristal de mémoire 5D. Les chercheurs pourraient en effet avoir la capacité de restaurer notre espèce dans des milliers ou millions d’années, mais aussi celui d’espèces en voie de disparition comme les plantes et les animaux.<ref>[https://trustmyscience.com/scientifiques-stocke-genome-humain-sur-cristal-5d-eternel/ https://trustmyscience.com/scientifiques-stocke-genome-humain-sur-cristal-5d-eternel]</ref>   
 
@@ -42,7 +42,7 @@ Chaque base de l'ADN (A, T, C, G) représente deux bits d'information, ce qui pe
 
 :::::::::::[[https://github.com/jeremywtp/watripont_barberis/blob/main/images/image7.png|width=500px]]
 
-== Processus de codage et de lecture ==
+=== Processus de codage et de lecture ===
 
 Le processus de stockage de données sur ADN commence par la synthèse de l'ADN. Les données sont d'abord converties en une séquence binaire qui est ensuite traduite en une séquence d'ADN à l'aide d'un algorithme qui associe chaque paire binaire à une base ADN. 
 Sachant qu’il n’y a pas de norme universelle pour l'encodage ADN/binaire, 10 pourrait correspondre à l'adénine (A), 01 à la thymine (T), et ainsi de suite.<ref>[https://drive.google.com/file/d/1GFE_KODWRSirZ5yIPJSnDbcpPPgnkHho/view?usp=sharing https://drive.google.com/file/d/1GFE_KODWRSirZ5yIPJSnDbcpPPgnkHho/view?usp=sharing]</ref>
@@ -51,6 +51,8 @@ Sachant qu’il n’y a pas de norme universelle pour l'encodage ADN/binaire, 10
 
 Une fois les données encodées, la synthèse d'ADN est réalisée par des machines capables de produire la séquence d'ADN artificielle correspondant à ces données. Ces brins d'ADN peuvent ensuite être stockés dans de petites capsules, prêtes à être lues des années plus tard. 
 Pour la récupération des données, l'ADN est séquencé pour lire les informations qu'il contient. Le séquençage de l'ADN, auparavant extrêmement coûteux, est désormais possible à partir de 2000 dollars.<ref>[https://nanoporetech.com/products/sequence/minion https://nanoporetech.com/products/sequence/minion]</ref>
+
+== Défis et perspectives ==
 
 Bien que prometteur, le stockage ADN présente encore des défis technologiques. L'un des principaux obstacles réside dans le coût élevé de la synthèse d'ADN supérieur aux autres formes de stockage actuelles.<ref>[https://drive.google.com/file/d/1G6BkMoneM993cW3VXNKq-SOAG_E3INO2/view?usp=sharing https://drive.google.com/file/d/1G6BkMoneM993cW3VXNKq-SOAG_E3INO2/view?usp=sharing]</ref> La vitesse d'écriture est encore très lente, ce qui limite l'usage de l'ADN aux applications d'archivage pour du stockage de données à long terme dit froid. À ce jour, le record de l’Université de Washington, Microsoft et Twist Bioscience ont permis de stocker 1 gigaoctet de données dans l'ADN et de récupérer ces informations avec une précision de 100 % sans erreurs.<ref>[https://www.washington.edu/news/2019/03/21/first-fully-automated-dna-data-storage https://www.washington.edu/news/2019/03/21/first-fully-automated-dna-data-storage]</ref>
 
