@@ -1,10 +1,10 @@
 = L'impact des données dans le monde actuel =
 
-Si le stockage informatique représente un enjeu pour notre futur c'est parce que celui-ci à un fort impact sur notre environnement notamment. La plupart de nos données sont stockées dans des infrastructures nommées datacenter.
+Si le stockage informatique représente un enjeu pour notre futur c'est parce que celui-ci a un fort impact sur notre environnement notamment. La plupart de nos données sont stockées dans des infrastructures nommées datacenter.
 
 ==Les datacenters et leur impact aujourd'hui.==
 ===Définition datacenter===
-Le datacenter ou centre de données est un lieu qui va regrouper des serveurs dans des baies (unités où les serveurs sont empilés). Des données vont être traitées, stockées et organisées dans ces serveurs. Le but du datacenter est de contenir une grande quantité données et il existe plusieurs types de datacenters<ref>https://www.cisco.com/c/fr_fr/solutions/data-center-virtualization/what-is-a-data-center.html</ref>.
+Le datacenter ou centre de données est un lieu qui va regrouper des serveurs dans des baies (unités où les serveurs sont empilés). Des données vont être traitées, stockées et organisées dans ces serveurs. Le but du datacenter est de contenir une grande quantité de données et il existe plusieurs types de datacenters<ref>https://www.cisco.com/c/fr_fr/solutions/data-center-virtualization/what-is-a-data-center.html</ref>.
 
 Datacenters internes ou traditionnels qui regroupent : <ref>https://hubblo.org/fr/blog/datacenters-imported-impacts/</ref>
 
@@ -16,7 +16,7 @@ Datacenters internes ou traditionnels qui regroupent : <ref>https://hubblo.org/f
 Datacenters “Cloud” qui regroupent : 
 
 *'''''Colocations''''' : datacenters opérés par un tier, pouvant héberger le système d’information de plusieurs entités clientes qui ont chacune leurs propre parc informatique, les clients pouvant être des entreprises (dont des entreprises du digital) ou des organisations publiques
-*'''''Les Hyperscalers''''' : datacenters opérés par et pour un fournisseur de services cloud. Ces datacenters ont généralement une capacité d’hébergement IT(technologies de l'information) plus importante car conçus pour l’hypercroissance.
+*'''''Les Hyperscalers''''' : datacenters opérés par et pour un fournisseur de services cloud. Ces datacenters ont généralement une capacité d’hébergement IT (technologies de l'information) plus importante car conçus pour l’hypercroissance.
 
 Les datacenters peuvent être de différentes échelles selon les activités des entreprises, les datacenters les plus grands en surface peuvent stocker beaucoup de données allant de plusieurs pétaoctets (10 puissance 15 octets) à plusieurs exaoctets (10 puissance 18 octets)<ref>https://etudestech.com/decryptage/data-center</ref>.
 
